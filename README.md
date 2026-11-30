@@ -47,3 +47,4 @@ open /Users/nameshin/mashroom/docs/support/privacy.html
 |------|------|
 | 2026-08-13 | 端末に内部版 1.1.0 と出うる注記を仕様ページへ追加 |
 | 2026-08-17 | 任意の開発支援ページ（donate.html）。口座は公開せずメール案内。PayPal.Me を掲載 |
+| 2026-11-30 | プライバシーに任意の iCloud Drive バックアップ（Exif は初期破棄）を追記 |
