@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>使い方ガイド | きのこ写真日記図鑑</title>
+  <style>
+    :root {
+      --bg: #f3f6f2;
+      --card: #ffffff;
+      --ink: #1c2b22;
+      --muted: #5a6b60;
+      --accent: #2d4a2f;
+      --accent-soft: #e7f0e6;
+      --line: #d5e0d4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+      background:
+        radial-gradient(circle at top left, #dcead8 0%, transparent 42%),
+        linear-gradient(180deg, #eef4ec 0%, var(--bg) 100%);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 20px 80px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid #c5d8c4;
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 2rem;
+      margin: 0 0 8px;
+      letter-spacing: 0.02em;
+    }
+    .lead {
+      color: var(--muted);
+      margin: 0 0 28px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px 22px 18px;
+      margin-bottom: 16px;
+      box-shadow: 0 8px 24px rgba(28, 43, 34, 0.04);
+    }
+    h2 {
+      font-size: 1.05rem;
+      margin: 0 0 10px;
+    }
+    h3 {
+      font-size: 0.95rem;
+      margin: 16px 0 6px;
+      color: var(--accent);
+    }
+    p, li { color: var(--ink); }
+    ul { margin: 8px 0 0; padding-left: 1.2em; }
+    a { color: var(--accent); }
+    .contact {
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .nav a {
+      text-decoration: none;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid #c5d8c4;
+    }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .warn {
+      background: #fff8f0;
+      border-color: #f0d9b8;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin: -8px 0 20px;
+    }
+      figure { margin: 14px auto 4px; max-width: 260px; }
+    figure img { width: 100%; border-radius: 22px; border: 1px solid var(--line); display:block; }
+    figcaption { color: var(--muted); font-size: .85rem; text-align:center; margin-top:6px; }
+    ol { margin: 8px 0 0; padding-left: 1.4em; }
+    .toc a { display:block; padding:3px 0; }
+    .new { font-size:11px; color:#7a5a12; background:#f4e3b5; border-radius:999px; padding:2px 8px; margin-left:6px; vertical-align:middle; }
+  </style>
+</head>
+<body>
+<main>
+<div class="badge">MANUAL</div>
+<h1>使い方ガイド</h1>
+<p class="lead">きのこ写真日記図鑑（Mashroom）の操作をまとめました。Ver 1.7 時点の内容です。</p>
+<div class="nav"><a href="./index.html">サポートトップ</a><a href="./privacy.html">プライバシーポリシー</a></div>
+
+<section class="toc"><h2>もくじ</h2>
+<a href="#tabs">1. 画面の構成</a><a href="#capture">2. 撮影して記録する</a><a href="#import">3. 過去の写真をまとめて取り込む</a>
+<a href="#records">4. 図鑑で見る・探す</a><a href="#edit">5. 記録を編集する（形態メモ）</a><a href="#share">6. 同定の相談に共有する</a>
+<a href="#calendar">7. カレンダーとマップ</a><a href="#summary">8. まとめ・時期で振り返る</a><a href="#season">9. この時期のきのこを画像で共有</a>
+<a href="#backup">10. iCloud バックアップと機種変更</a><a href="#settings">11. 設定</a><a href="#faq">12. よくある質問</a></section>
+
+<section id="tabs"><h2>1. 画面の構成</h2>
+<p>画面下のタブで切り替えます。</p>
+<ul><li><strong>図鑑</strong>：記録の一覧。撮影・取り込み・設定もここから</li>
+<li><strong>カレンダー</strong>：日・週・月ごとに記録を見る</li>
+<li><strong>マップ</strong>：位置のある記録を地図で見る（アプリ内だけの表示）</li>
+<li><strong>まとめ</strong>：記録数や月ごとの数、時期での振り返り</li></ul></section>
+
+<section id="capture"><h2>2. 撮影して記録する</h2>
+<ol><li>図鑑の「撮影して記録」をタップ</li>
+<li>ガイドに沿って、全景・傘・傘と柄の形・ひだ／管孔・柄・断面を順に撮影（不要なものは「スキップ」）</li>
+<li>1枚ごとに「次へ」か「撮り直す」を選ぶ。ライブラリの写真を使うこともできます</li>
+<li>和名（任意）、採取の有無（観察のみ／採取あり）を入れて「保存する」</li></ol>
+<p>倍率ボタンやマクロで寄って撮れます。「カメラロールにも保存」をオンにすると写真アプリにも残ります。公園など採取できない場所は「観察のみ」にしておくと、あとで絞り込めます。</p></section>
+
+<section id="import"><h2>3. 過去の写真をまとめて取り込む</h2>
+<ol><li>図鑑の「まとめて取り込み」で写真を選ぶ</li>
+<li>大きく見ながら部位のラベルを付ける（「1枚ずつラベル付け」も可）</li>
+<li>日時・位置は写真の情報（EXIF）から入ります。位置がない写真はマップで指定できます</li>
+<li>「登録内容を確認」して保存</li></ol></section>
+
+<section id="records"><h2>4. 図鑑で見る・探す</h2>
+<figure><img src="manual/records.jpg" alt="図鑑の画面"><figcaption>図鑑：上に種類数と記録数</figcaption></figure>
+<ul><li>上の検索欄で、名前・科・属・メモを探せます</li>
+<li>「並べ方」で日付順・名前順などを切り替え。表示は「横に流れる段」か「タイル一覧」</li>
+<li>同定の確度や採取の有無で絞り込めます</li>
+<li>各段の「すべて」でその月の記録を一覧表示</li>
+<li>記録をタップすると詳細（写真・日時・EXIF・地図）</li></ul></section>
+
+<section id="edit"><h2>5. 記録を編集する（形態メモ）</h2>
+<figure><img src="manual/morphology.jpg" alt="形態メモ"><figcaption>形態メモ：イラストをタップして記録</figcaption></figure>
+<p>記録詳細の「編集」から、名前・同定の確度・採取の有無・位置・サイズを変えられます。形態メモでは傘の形・表面・縁などをイラストから選びます（もう一度タップで解除）。写真の部位は「写真のラベルを整理」で付け直せます。</p></section>
+
+<section id="share"><h2>6. 同定の相談に共有する</h2>
+<figure><img src="manual/share_check.jpg" alt="共有チェック"><figcaption>共有チェック：足りない写真がわかる</figcaption></figure>
+<ol><li>記録詳細の「共有（Facebook・iNaturalist）」をタップ</li>
+<li>同定に必要な写真がそろっているか確認</li>
+<li>投稿文のスタイルを選んで編集し、共有先を選ぶ</li></ol>
+<p>位置は初期設定で載せません。投稿文はクリップボードにもコピーされます。iNaturalist は設定で連携すると、アプリから直接投稿できます。</p></section>
+
+<section id="calendar"><h2>7. カレンダーとマップ</h2>
+<ul><li><strong>カレンダー</strong>：日・週・月の表示を切り替え。前の年の同じころの記録も並びます</li>
+<li><strong>マップ</strong>：位置のある記録をピンで表示。位置のない記録は表示されません（件数を表示）</li></ul></section>
+
+<section id="summary"><h2>8. まとめ・時期で振り返る<span class="new">1.7</span></h2>
+<figure><img src="manual/summary.jpg" alt="まとめ"><figcaption>まとめ：記録・写真の数と月ごとのグラフ</figcaption></figure>
+<ul><li>記録数・写真数・今年の記録数、月ごとの記録数を表示</li>
+<li>「去年の今ごろ」に、前の年の同じ時期の記録が出ます</li>
+<li>「時期を選んで振り返る」：基準日と幅（前後7日・14日・30日）を選ぶと、年をまたいでその時期の記録を表示。月ボタンでその月の中ごろへ移動</li></ul></section>
+
+<section id="season"><h2>9. この時期のきのこを画像で共有<span class="new">1.7</span></h2>
+<figure><img src="manual/season_share.jpg" alt="画像で共有"><figcaption>12件ずつの画像にまとまる</figcaption></figure>
+<ol><li>まとめ →「時期を選んで振り返る」で時期を選ぶ</li>
+<li>右上の共有ボタンをタップ（画像を作るまで数秒かかります）</li>
+<li>左右にめくって確認し、「共有・保存」で SNS に送るか写真に保存</li></ol>
+<p>1枚に12件まで、多いときは複数枚になります。画像に場所の情報は入りません。名前は記録したときのままです。</p></section>
+
+<section id="backup"><h2>10. iCloud バックアップと機種変更</h2>
+<ul><li>設定の「iCloudにバックアップ」をオンにすると、記録と写真を iCloud Drive に保存します</li>
+<li>新しい iPhone や再インストール後は、設定の「iCloudから復元」で戻せます</li>
+<li>記録が消えても写真が端末に残っていれば「写真から記録を復元」で作り直せます（名前やメモは戻りません）</li></ul>
+<p>複数の端末での自動同期には対応していません。</p></section>
+
+<section id="settings"><h2>11. 設定</h2>
+<p>図鑑の左上の歯車から開きます。</p>
+<ul><li>撮影時にカメラロールへコピー</li><li>追加する写真の保存画質</li><li>iCloud バックアップ・復元</li><li>iNaturalist との連携・解除</li></ul></section>
+
+<section id="faq"><h2>12. よくある質問</h2>
+<h3>アプリはきのこの名前を判定しますか？</h3><p>いいえ。名前は自分で記録するものです。食べられるかどうかの判断には使わないでください。</p>
+<h3>位置は外に出ますか？</h3><p>共有時は初期設定で位置を載せません。マップはアプリ内の表示だけです。</p>
+<h3>ログインは必要ですか？</h3><p>不要です。データは端末内（と、オンにした場合は自分の iCloud Drive）に保存されます。</p></section>
+
+<footer>ご不明な点は <a href="./index.html">サポートページ</a> のお問い合わせからどうぞ。</footer>
+</main>
+</body>
+</html>
